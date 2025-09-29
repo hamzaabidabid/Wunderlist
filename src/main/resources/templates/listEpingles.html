@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="Layout.html">
+<head>
+    <meta charset="UTF-8">
+    <title>Tâches avec étiquettes</title>
+    <!-- Ajoutez les liens vers les CSS et les scripts nécessaires -->
+</head>
+<body>
+<div layout:fragment="content1">
+
+    <h1>Liste des étiquettes pour la tâche</h1>
+    <ul>
+        <li th:each="etiquette : ${tache.etiquetteTache}">
+            <span th:text="${etiquette.titre}"></span>
+        </li>
+    </ul>
+
+
+
+</div>
+</body>
+</html>

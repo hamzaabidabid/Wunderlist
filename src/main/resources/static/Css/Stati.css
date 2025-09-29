@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.menu-icon {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    color: #7071d7;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.main-content {
+    flex: 1;
+    padding-left: 250px;
+}
+
+.liste-taches {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.container {
+    display: flex;
+    position: relative;
+}
+
+.sidebar {
+    background-color: #7071d7;
+    color: #fff;
+    width: 250px;
+    height: 100vh;
+    transition: width 0.3s ease;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.menu-icon {
+    position: fixed;
+    top: 8px;
+    left: 20px;
+    color: #ffffff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.content {
+    flex: 1;
+    padding-left: 250px;
+}
+
+.sidebar nav ul {
+    list-style-type: none;
+    padding: 50px 0;
+    margin: 0;
+}
+
+.sidebar nav ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 20px 25px;
+    border-radius: 10px;
+}
+
+.sidebar nav ul li a:hover {
+    background-color: #7071d7;
+}
+
+.sidebar.open {
+    transform: translateX(0);
+}
+
+.sidebar:not(.open) {
+    transform: translateX(-100%);
+}
+
+.navbar-horizontal {
+    background-color: #7071d7;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgb(243, 243, 243);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #ffffff;
+    position: relative;
+    left: 35px;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.profile-icon {
+    margin-right: 10px;
+    color: #ffffff;
+}
+
+.navbar-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.navbar-nav a:hover {
+    color: #007bff;
+}
